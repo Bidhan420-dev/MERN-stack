@@ -1,0 +1,31 @@
+<html>
+<head>
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .hello{
+            width: 200px;
+            height: 200px;
+            background-color: aqua;
+            transform: rotate(75deg) scale(0.3);
+            animation: myanimation 5s ease 3s infinite alternate backwards;
+        }
+        @keyframes myanimation {
+            from{
+                
+            }
+            to{
+                background-color: blue;
+                transform: translateX(600px);
+            }
+        }
+        /* remaining CSS:grid(flex), combinator, pseudoclass, color format(rgb, rgba, #asfas(hexadecimal format)), unit(px,%,vw,vh,em) */
+    </style>
+</head>
+<body>
+    <div class="hello">Hello</div>
+    
+</body>
+</html>
